@@ -848,6 +848,19 @@ img.testi-avatar{
   .hero-content .eyebrow{animation:none;}
 }
 
+/* ===== PHONE: keep the automatic movement, with its own slower timing ===== */
+@media (max-width:760px){
+  /* galleries and landing-page carousels: 4 photos per loop, about 6 seconds each */
+  .marquee-track,
+  .gal-track{animation-duration:24s !important;}
+
+  /* testimonials (landing, fashion and interior): 4 cards per loop, about 6 seconds each */
+  .testi-track{animation-duration:24s !important;}
+
+  /* placements: 8 photos per loop, about 6 seconds each */
+  .pl-track{animation-duration:48s !important;}
+}
+
 </style>
 </head>
 <body>
