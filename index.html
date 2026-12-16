@@ -860,7 +860,31 @@ img.testi-avatar{
   /* placements: 8 photos per loop, about 6 seconds each */
   .pl-track{animation-duration:48s !important;}
 }
-
+/* ===== PHONE: stop the items shrinking, so the loop distance matches the content ===== */
+@media (max-width:760px){
+  .marquee-track,
+  .gal-track,
+  .testi-track,
+  .pl-track{
+    width:max-content !important;
+    min-width:max-content;
+  }
+  .marquee-track > *,
+  .gal-track > *,
+  .testi-track > *,
+  .pl-track > *,
+  .testi-group,
+  .gal-group,
+  .pl-group{
+    flex-shrink:0 !important;
+    min-width:max-content;
+  }
+  .testi-card,
+  .carousel-slide,
+  .pl-item{
+    flex-shrink:0 !important;
+  }
+}
 </style>
 </head>
 <body>
