@@ -8,6 +8,7 @@
 <meta name="keywords" content="fashion designing course, fashion design career, fashion design scope, fashion designer jobs, fashion design diploma, admissions">
 <meta name="author" content="Stitch & Space Institute">
 <link rel="canonical" href="https://www.stitchandspace.edu/fashion-designing.html">
+<link rel="SHORTCUT ICON" href="gift_favicon.ico" title="Fashion Designing College in Guwahati, Interior Design Course College in Guwahati, Fashion Designing Course in Guwahati, Textile designing course in Guwahati Assam, Fashion Institutes in guwahati, Institute of fashion technology in guwahati, Interior Institutes in Guwahati">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Fashion Designing Course — Stitch & Space Institute">
@@ -648,18 +649,86 @@ img.testi-avatar{
 @media (prefers-reduced-motion:reduce){
   .hero-badge{animation:none;}
 }
+/* ===== STUDENT TESTIMONIALS CAROUSEL (fashion & interior pages) ===== */
+.tc-marquee{
+  width:100%;
+  overflow:hidden;
+  margin-top:24px;
+}
+.tc-track{
+  display:flex;
+  width:max-content;
+  animation:tc-loop 80s linear infinite;   /* lower the number to go faster */
+  will-change:transform;
+}
+.tc-group{
+  display:flex;
+  gap:20px;
+  padding-right:20px;                      /* same space after the last card as between cards */
+  flex:0 0 auto;
+}
+.tc-card{
+  flex:0 0 auto;
+  width:min(520px,88vw);
+  display:flex;
+  gap:24px;
+  align-items:stretch;
+  background:var(--white);
+  border:1px solid var(--line-dark);
+  border-radius:var(--radius);
+  padding:24px;
+}
+.tc-photo{flex:0 0 150px;}
+.tc-photo img{
+  display:block;
+  width:150px;
+  height:150px;
+  object-fit:cover;
+  object-position:center;                  /* change to e.g. "50% 30%" to shift the crop */
+  border-radius:16px;
+  border:1px solid var(--line-dark);
+}
+.tc-body{
+  flex:1;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+}
+.tc-quote{
+  font-family:'Fraunces',serif;
+  font-style:italic;
+  font-size:17px;
+  line-height:1.5;
+  color:#222;
+}
+.tc-person{
+  margin-top:auto;                         /* pushes name and designation to the bottom */
+  padding-top:16px;
+  text-align:right;
+}
+.tc-person b{display:block;font-size:15px;color:var(--black);}
+.tc-person span{display:block;font-size:12px;color:var(--gray);letter-spacing:0.02em;}
+.tc-track:hover{animation-play-state:paused;}
+@keyframes tc-loop{
+  from{transform:translate3d(0,0,0);}
+  to{transform:translate3d(-50%,0,0);}     /* moves exactly one set, then restarts */
+}
 
-/* ===== PHONE: keep the automatic movement, with its own slower timing ===== */
+/* Phones: smaller cards, slower timing, and no shrinking so every card shows */
 @media (max-width:760px){
-  /* galleries and landing-page carousels: 4 photos per loop, about 6 seconds each */
-  .marquee-track,
-  .gal-track{animation-duration:24s !important;}
-
-  /* testimonials (landing, fashion and interior): 4 cards per loop, about 6 seconds each */
-  .testi-track{animation-duration:24s !important;}
-
-  /* placements: 8 photos per loop, about 6 seconds each */
-  .pl-track{animation-duration:48s !important;}
+  .tc-card{width:86vw;padding:18px;gap:16px;}
+  .tc-photo{flex-basis:110px;}
+  .tc-photo img{width:110px;height:110px;border-radius:14px;}
+  .tc-quote{font-size:15px;}
+  .tc-track{animation-duration:48s !important;}   /* phone timing: about 6 seconds per card */
+  .tc-card,.tc-group,.tc-photo{flex-shrink:0 !important;}
+  .tc-marquee{-webkit-mask-image:none;mask-image:none;}
+}
+/* Rounded corners for testimonial cards */
+.testi-card,
+.tc-card{
+  border-radius:20px;   /* raise for rounder corners, lower for less */
+  overflow:hidden;      /* keeps the photo inside the rounded corners */
 }
 </style>
 </head>
@@ -697,7 +766,7 @@ img.testi-avatar{
     <p class="hero-badge">Admissions Open — 2026 Batch</p>
     <p class="breadcrumb"><a href="index.html">Home</a> / Fashion Designing</p>
     <h1>Fashion <em>Designing</em></h1>
-    <p class="hero-sub">From first sketch to final stitch — a studio-based diploma in garment construction, draping, textiles and collection development.</p>
+    <p class="hero-sub">From first sketch to final stitch — a 4-year studio-based design programme in garment construction, draping, textiles and collection development.</p>
     <div class="hero-actions">
       <a href="#apply" class="btn btn-primary">Apply for This Course</a>
       <a href="#course-details" class="btn btn-outline">See Course Details</a>
@@ -766,7 +835,7 @@ Affiliated with Gauhati University</b></p>
     </div>
     <div class="about-figure">
       <span class="about-tag">Since 2009</span>
-      <img src="11.jpg.jpeg" alt="">
+      <img src="Cream couture under blue-purple runway lights.png" alt="">
     </div>
   </div>
 </section>
@@ -978,85 +1047,77 @@ Affiliated with Gauhati University</b></p>
       <h2>What our students say.</h2>
     </div>
   </div>
-  <div class="marquee">
-    <div class="testi-track">
-      <div class="testi-group">
-      <article class="testi-card">
-        <div class="testi-photo">
-          <img src="PHURPA-WANGMO.jpg" alt="Phurpa Wangmo, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <div class="testi-body">
-          <p class="testi-quote">"Choosing GIFT was a game-changer for me! Their unique and advanced training methodology equipped me with the skills and confidence to excel. Thrilled to kickstart my career as an AI Fashion Prompter at Caimeera, Mumbai!"</p>
-          <div class="testi-person">
-            <b>Phurpa Wangmo</b>
-            <span>Fashion & Textile Designing, Batch of 2021</span>
-          </div>
+<div class="tc-marquee">
+  <div class="tc-track">
+    <div class="tc-group">
+
+      <article class="tc-card">
+        <div class="tc-photo"><img src="PHURPA-WANGMO.jpg" alt="Phurpa Wangmo, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"Choosing GIFT was a game-changer for me! Their unique and advanced training methodology equipped me with the skills and confidence to excel. Thrilled to kickstart my career as an AI Fashion Prompter at Caimeera, Mumbai!"</p>
+          <div class="tc-person"><b>Phurpa Wangmo</b><span>Fashion & Textile Designing, Batch of 2021</span></div>
         </div>
       </article>
 
-      
-      <article class="testi-card">
-        <div class="testi-photo">
-          <img src="iba.jpeg" alt="Ibadhaun M Khryeim, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <div class="testi-body">
-          <p class="testi-quote">"GIFT was the turning point in my journey as a fashion designer and entrepreneur. Today, as the proud owner of QUAD’S K, Shillong, I owe my success to the strong foundation built at GIFT - this is where your journey begins!"</p>
-          <div class="testi-person">
-            <b>Ibadhaun M Khryeim</b>
-            <span>Fashion & Textile Designing, Batch of 2016</span>
-          </div>
+      <article class="tc-card">
+        <div class="tc-photo"><img src="iba.jpeg" alt="Ibadhaun M Khryeim, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"GIFT was the turning point in my journey as a fashion designer and entrepreneur. Today, as the proud owner of QUAD’S K, Shillong, I owe my success to the strong foundation built at GIFT - this is where your journey begins!"</p>
+          <div class="tc-person"><b>Ibadhaun M Khryeim</b><span>Fashion & Textile Designing, Batch of 2016</span></div>
         </div>
       </article>
 
-      <article class="testi-card">
-        <div class="testi-photo">
-          <img src="LEISHANG.jpg" alt="Leishang Martha Chanu, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <div class="testi-body">
-          <p class="testi-quote">"From passion to profession! GIFT nurtured my creative spirit and equipped me with the skills to excel as a Textile Designer.  I'm now living my dream at Econic Clothing LLP,  Guwahati.  Thanks to GIFT from the core of my heart"</p>
-          <div class="testi-person">
-            <b>Leishang Martha Chanu</b>
-            <span>Fashion & Textile Designing, Batch of 2021</span>
-          </div>
+      <article class="tc-card">
+        <div class="tc-photo"><img src="LEISHANG.jpg" alt="Leishang Martha Chanu, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"From passion to profession! GIFT nurtured my creative spirit and equipped me with the skills to excel as a Textile Designer.  I'm now living my dream at Econic Clothing LLP,  Guwahati.  Thanks to GIFT from the core of my heart"</p>
+          <div class="tc-person"><b>Leishang Martha Chanu</b><span>Fashion & Textile Designing, Batch of 2021</span></div>
         </div>
       </article>
 
-      <!-- Repeat copies for the seamless loop (hidden from screen readers) -->
-      
-
-      <article class="testi-card">
-        <div class="testi-photo">
-          <img src="TANNU.jpg" alt="Tanu pandit, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <div class="testi-body">
-          <p class="testi-quote">"GIFT empowered me to make a real impact in the fashion world!  Thanks to their incredible program, I'm now thriving at Mahura Weaves.  GIFT doesn't just teach fashion; they ignite passion and build careers!"</p>
-          <div class="testi-person">
-            <b>Tanu Pandit</b>
-            <span>Fashion and Textile Designing, Batch of 2021</span>
-          </div>
+      <article class="tc-card">
+        <div class="tc-photo"><img src="TANNU.jpg" alt="Tanu pandit, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"GIFT empowered me to make a real impact in the fashion world!  Thanks to their incredible program, I'm now thriving at Mahura Weaves.  GIFT doesn't just teach fashion; they ignite passion and build careers!"</p>
+          <div class="tc-person"><b>Tanu Pandit</b><span>Fashion & Textile Designing, Batch of 2021</span></div>
         </div>
       </article>
 
-      
-
-      <article class="testi-card">
-        <div class="testi-photo">
-          <img src="bora.jpeg" alt="Sukanya Bora, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <div class="testi-body">
-          <p class="testi-quote">"GIFT was the launchpad for my dreams. The hands-on learning, expert faculty, and creative environment gave me the confidence to start my own boutique <strong>"SHAJON"</strong>. GIFT is perfect place to turn passion into a profession!"</p>
-          <div class="testi-person">
-            <b>Sukanya Bora</b>
-            <span>Fashion & Textile Designing, Batch of 2018</span>
-          </div>
+      <article class="tc-card">
+        <div class="tc-photo"><img src="bora.jpeg" alt="Sukanya Bora, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"GIFT was the launchpad for my dreams. The hands-on learning, expert faculty, and creative environment gave me the confidence to start my own boutique <strong>"SHAJON"</strong>. GIFT is perfect place to turn passion into a profession!"</p>
+          <div class="tc-person"><b>Sukanya Bora</b><span>Fashion & Textile Designing, Batch of 2018</span></div>
         </div>
       </article>
+
+      <article class="tc-card">
+        <div class="tc-photo"><img src="lillybel marak.jpg.jpeg" alt="LILLYBEL MARAK, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"GIFT gives us a lot of opportunities to work with the Renowned Designers and it's very helpful for us to work with them. Ilove GIFT because it's like a Family for us. We have learned so many things and what I love the most is the Practical where we can play music and work without tension. Because of GIFT, I'm getting a chance to work in Guwahati Central as a Fashion Consultant."</p>
+          <div class="tc-person"><b>LILLYBEL MARAK</b><span>Fashion Designing, Batch of 2017</span></div>
+        </div>
+      </article>
+
+      <article class="tc-card">
+        <div class="tc-photo"><img src="Pallabi baishya.jpg.jpeg" alt="PALLABI BAISHYA, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"I chose GIFT to improve my design skills, and it was a life-changing experience. The skilled and passionate faculties guided me with real industry knowledge. Today, I am a Fashion Designer and Entrepreneur, and I have started my own boutique, Wardrobe GALLERIA by PB. I’m grateful to GIFT for helping me achieve my dreams."</p>
+          <div class="tc-person"><b>PALLABI BAISHYA</b><span>Fashion & Textile Designing, Batch of 2016</span></div>
+        </div>
+      </article>
+
+      <article class="tc-card">
+        <div class="tc-photo"><img src="ALAKESH MAZUMDAR.jpg.jpeg" alt="ALAKESH MAZUMDAR, student of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"My time at GIFT has been one of the most valuable experiences of my life. Within a year, the institute helped me develop my creativity, confidence, and professional presentation. I also had the opportunity to intern at **Brand Factory, Guwahati as a Visual Merchandiser. Currently, I am working with the Assam Skill Development Mission."</p>
+          <div class="tc-person"><b>ALAKESH MAZUMDAR</b><span>Fashion & Textile Designing, Batch of 2016</span></div>
+        </div>
+      </article>
+
     </div>
   </div>
-  </div>
-</section>
-<div class="stitch on-dark"></div>
-
+</div></section>
 <!-- ============ APPLICATION FORM ============ -->
 <section id="apply" class="on-black">
   <div class="container contact-wrap">
@@ -1203,6 +1264,20 @@ Affiliated with Gauhati University</b></p>
     formStatus.textContent = "Thanks — your enquiry has been received. We'll be in touch within one working day.";
     contactForm.reset();
   });
+</script>
+<script>
+(function(){
+  var track = document.querySelector('.tc-track');
+  if(!track) return;
+  var group = track.querySelector('.tc-group');
+  if(!group || track.querySelector('.tc-clone')) return;
+
+  var copy = group.cloneNode(true);
+  copy.classList.add('tc-clone');
+  copy.setAttribute('aria-hidden', 'true');
+  copy.querySelectorAll('img').forEach(function(img){ img.alt = ''; });
+  track.appendChild(copy);
+})();
 </script>
 
 </body>
