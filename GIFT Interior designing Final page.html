@@ -8,6 +8,7 @@
 <meta name="keywords" content="interior designing course, interior design career, interior design scope, interior designer jobs, interior design diploma, admissions">
 <meta name="author" content="Stitch & Space Institute">
 <link rel="canonical" href="https://www.stitchandspace.edu/interior-designing.html">
+<link rel="SHORTCUT ICON" href="gift_favicon.ico" title="Fashion Designing College in Guwahati, Interior Design Course College in Guwahati, Fashion Designing Course in Guwahati, Textile designing course in Guwahati Assam, Fashion Institutes in guwahati, Institute of fashion technology in guwahati, Interior Institutes in Guwahati">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Interior Designing Course — Stitch & Space Institute">
@@ -627,18 +628,80 @@ img.testi-avatar{
 @media (prefers-reduced-motion:reduce){
   .hero-badge{animation:none;}
 }
+/* ===== STUDENT TESTIMONIALS CAROUSEL (fashion & interior pages) ===== */
+.tc-marquee{
+  width:100%;
+  overflow:hidden;
+  margin-top:24px;
+}
+.tc-track{
+  display:flex;
+  width:max-content;
+  animation:tc-loop 80s linear infinite;   /* lower the number to go faster */
+  will-change:transform;
+}
+.tc-group{
+  display:flex;
+  gap:20px;
+  padding-right:20px;                      /* same space after the last card as between cards */
+  flex:0 0 auto;
+}
+.tc-card{
+  flex:0 0 auto;
+  width:min(520px,88vw);
+  display:flex;
+  gap:24px;
+  align-items:stretch;
+  background:var(--white);
+  border:1px solid var(--line-dark);
+  border-radius:var(--radius);
+  padding:24px;
+}
+.tc-photo{flex:0 0 150px;}
+.tc-photo img{
+  display:block;
+  width:150px;
+  height:150px;
+  object-fit:cover;
+  object-position:center;                  /* change to e.g. "50% 30%" to shift the crop */
+  border-radius:16px;
+  border:1px solid var(--line-dark);
+}
+.tc-body{
+  flex:1;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+}
+.tc-quote{
+  font-family:'Fraunces',serif;
+  font-style:italic;
+  font-size:17px;
+  line-height:1.5;
+  color:#222;
+}
+.tc-person{
+  margin-top:auto;                         /* pushes name and designation to the bottom */
+  padding-top:16px;
+  text-align:right;
+}
+.tc-person b{display:block;font-size:15px;color:var(--black);}
+.tc-person span{display:block;font-size:12px;color:var(--gray);letter-spacing:0.02em;}
+.tc-track:hover{animation-play-state:paused;}
+@keyframes tc-loop{
+  from{transform:translate3d(0,0,0);}
+  to{transform:translate3d(-50%,0,0);}     /* moves exactly one set, then restarts */
+}
 
-/* ===== PHONE: keep the automatic movement, with its own slower timing ===== */
+/* Phones: smaller cards, slower timing, and no shrinking so every card shows */
 @media (max-width:760px){
-  /* galleries and landing-page carousels: 4 photos per loop, about 6 seconds each */
-  .marquee-track,
-  .gal-track{animation-duration:24s !important;}
-
-  /* testimonials (landing, fashion and interior): 4 cards per loop, about 6 seconds each */
-  .testi-track{animation-duration:24s !important;}
-
-  /* placements: 8 photos per loop, about 6 seconds each */
-  .pl-track{animation-duration:48s !important;}
+  .tc-card{width:86vw;padding:18px;gap:16px;}
+  .tc-photo{flex-basis:110px;}
+  .tc-photo img{width:110px;height:110px;border-radius:14px;}
+  .tc-quote{font-size:15px;}
+  .tc-track{animation-duration:48s !important;}   /* phone timing: about 6 seconds per card */
+  .tc-card,.tc-group,.tc-photo{flex-shrink:0 !important;}
+  .tc-marquee{-webkit-mask-image:none;mask-image:none;}
 }
 </style>
 </head>
@@ -650,7 +713,7 @@ img.testi-avatar{
     <img src="gift logo.png" alt="logo" class="logo-img">
     <nav class="primary-nav" id="primaryNav">
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="Gift Final landing page.html">Home</a></li>
         <li><a href="#about-interior">About</a></li>
         <li><a href="#scope">Career Scope</a></li>
         <li><a href="#course-details">Course Details</a></li>
@@ -676,7 +739,7 @@ img.testi-avatar{
     <p class="hero-badge">Admissions Open — 2026 Batch</p>
     <p class="breadcrumb"><a href="index.html">Home</a> / Interior Designing</p>
     <h1>Interior <em>Designing</em></h1>
-    <p class="hero-sub">Where space becomes the material you shape — a studio-based diploma in spatial planning, materials, lighting and visualisation.</p>
+    <p class="hero-sub">Where space becomes the material you shape — a 4-year studio-based design programme in spatial planning, materials, lighting and visualisation.</p>
     <div class="hero-actions">
       <a href="#contactForm" class="btn btn-primary">Apply for This Course</a>
       <a href="#course-details" class="btn btn-outline">See Course Details</a>
@@ -956,58 +1019,69 @@ Affiliated with Gauhati University</b></p>
       <h2>What our students say.</h2>
     </div>
   </div>
-  <div class="marquee">
-    <div class="testi-track">
-      <div class="testi-group">
-      
+  <div class="tc-marquee">
+  <div class="tc-track">
+    <div class="tc-group">
 
-      <article class="testi-card">
-        <div class="testi-photo">
-          <img src="david.jpg" alt="David Kharia, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <div class="testi-body">
-          <p class="testi-quote">"GIFT ignited my passion for design and gave me the tools to turn it into a thriving career! Now, as a Junior Interior Designer at Livspace, I'm creating spaces people love.   If you're serious about pursuing your career in interior design, then GIFT is your launchpad!"</p>
-          <div class="testi-person">
-            <b>David Kharia</b>
-            <span>Interior Designing, Batch of 2021</span>
-          </div>
+      <article class="tc-card">
+        <div class="tc-photo"><img src="Ankita gupta,.jpg.jpeg" alt="ANKITA GUPTA, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"Shaping one's one's educational personality is intricate deed in itself and here at GIFT, I have achieved that. Apart from the enigma of teaching are core assets of this college. Thank you GIFT. books, I have learned several skills and I can feel the sense of maturity within me. The family environment with excellent"</p>
+          <div class="tc-person"><b>ANKITA GUPTA</b><span>Interior Designing, Batch of 2016</span></div>
         </div>
       </article>
 
-      
-
-      <!-- Repeat copies for the seamless loop (hidden from screen readers) -->
-      <article class="testi-card">
-        <div class="testi-photo">
-          <img src="ANANYA.jpg" alt="Ananya Adhikari, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <div class="testi-body">
-          <p class="testi-quote">"GIFT's B.Sc. in Interior Design was the perfect foundation!  Now, as an Assistant Interior Designer at MSA Design Studio, I'm bringing spaces to life. GIFT gave me the skills and confidence to launch my career!"</p>
-          <div class="testi-person">
-            <b>Ananya Adhikari</b>
-            <span>Interior Designing, Batch of 2021</span>
-          </div>
+      <article class="tc-card">
+        <div class="tc-photo"><img src="donbok talang.jpg.jpeg" alt="DONBOK TALANG, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"The days at GIFT were the Golden Days. GIFT not only taught me how to showcase my creativity but also the value of discipline necessary in this field. Presently, I am working as an Interior Designer at Hafele Design, Guwahati, a German Base Company."</p>
+          <div class="tc-person"><b>DONBOK TALANG</b><span>Interior Designing, Batch of 2016</span></div>
         </div>
       </article>
 
-
-      <article class="testi-card">
-        <div class="testi-photo">
-          <img src="RAMAVTAR.jpg" alt="Ram Avtar Modi, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <div class="testi-body">
-          <p class="testi-quote">"GIFT provided the foundation for my success. Thanks to their guidance, I'm now an established Interior & Landscape Designer with my own firm, Vastavik: The Design Den"</p>
-          <div class="testi-person">
-            <b>Ram Avtar Modi</b>
-            <span>Interior Designing, Batch of 2016</span>
-          </div>
+      <article class="tc-card">
+        <div class="tc-photo"><img src="KUMGHATO CHOPHY.jpg.jpeg" alt="KUMGHATO CHOPHY, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"My days at GIFT has been an amazing journey. The faculty members are not only skilled but also have a cheerful and friendly attitude which makes the leaming experience more fun and easier. The Teaching Staff as well as the Administrative members are ever ready to give a helping hand to the students. I am very grateful to have been a part of this institution"</p>
+          <div class="tc-person"><b>KUMGHATO CHOPHY</b><span>Interior Designing, Batch of 2016</span></div>
         </div>
       </article>
 
-      
+      <article class="tc-card">
+        <div class="tc-photo"><img src="JURISHMRITA RONGPI.jpg.jpeg" alt="JURISHMRITA RONGPI, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"My time at GIFT was truly memorable. The institute has experienced faculty members who are very supportive and cooperative. The cordial relationship between faculty and students created a great learning environment and helped me grow both professionally and personally during the three years of my course"</p>
+          <div class="tc-person"><b>JURISHMRITA RONGPI</b><span>Interior Designing, Batch of 2016</span></div>
+        </div>
+      </article>
+
+      <article class="tc-card">
+        <div class="tc-photo"><img src="RAMAVTAR.jpg" alt="Ram Avtar Modi, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"GIFT provided the foundation for my success. Thanks to their guidance, I'm now an established Interior & Landscape Designer with my own firm, Vastavik: The Design Den"</p>
+          <div class="tc-person"><b>Ram Avtar Modi</b><span>Interior Designing, Batch of 2016</span></div>
+        </div>
+      </article>
+
+      <article class="tc-card">
+        <div class="tc-photo"><img src="ANANYA.jpg" alt="Ananya Adhikari, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"GIFT's B.Sc. in Interior Design was the perfect foundation!  Now, as an Assistant Interior Designer at MSA Design Studio, I'm bringing spaces to life. GIFT gave me the skills and confidence to launch my career!"</p>
+          <div class="tc-person"><b>Ananya Adhikari</b><span>Interior Designing, Batch of 2021</span></div>
+        </div>
+      </article>
+
+      <article class="tc-card">
+        <div class="tc-photo"><img src="david.jpg" alt="David Kharia, student of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div>
+        <div class="tc-body">
+          <p class="tc-quote">"GIFT ignited my passion for design and gave me the tools to turn it into a thriving career! Now, as a Junior Interior Designer at Livspace, I'm creating spaces people love.   If you're serious about pursuing your career in interior design, then GIFT is your launchpad!"</p>
+          <div class="tc-person"><b>David Kharia</b><span>Interior Designing, Batch of 2021</span></div>
+        </div>
+      </article>
+
     </div>
   </div>
-  </div>
+</div>
 </section>
 
 <div class="stitch on-dark"></div>
@@ -1158,6 +1232,20 @@ Affiliated with Gauhati University</b></p>
     formStatus.textContent = "Thanks — your enquiry has been received. We'll be in touch within one working day.";
     contactForm.reset();
   });
+</script>
+<script>
+(function(){
+  var track = document.querySelector('.tc-track');
+  if(!track) return;
+  var group = track.querySelector('.tc-group');
+  if(!group || track.querySelector('.tc-clone')) return;
+
+  var copy = group.cloneNode(true);
+  copy.classList.add('tc-clone');
+  copy.setAttribute('aria-hidden', 'true');
+  copy.querySelectorAll('img').forEach(function(img){ img.alt = ''; });
+  track.appendChild(copy);
+})();
 </script>
 
 </body>
