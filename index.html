@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Stitch & Space Institute — Fashion & Interior Design School</title>
-<meta name="description" content="Stitch & Space Institute trains the next generation of fashion and interior designers through studio-based courses, industry mentorship, and hands-on portfolio work.">
-<meta name="keywords" content="fashion design institute, interior design school, design courses, fashion designing course, interior designing course, admissions">
+<title>Guwahati Institute of Fashion Technology - Fashion, Interior, Textile Designing Course in Guwahati | Interior Design College in Guwahati | Degree, Diploma courses - Affiliated to Gauhati University</title>
+<meta name="description" content="Fashion Designing College in Guwahati, Interior Design College in Guwahati, College of Textile Course in Guwahati, The best college/institute of Fashion,Interior and Textile course in Assam">
+<meta name="keywords" content="GIFT, Designing, Interior, Textile, Fashion, Technology, Guwahati, Textile, Guwahati, Design, Institute">
 <meta name="author" content="Stitch & Space Institute">
 <link rel="canonical" href="https://www.stitchandspace.edu/">
+<link rel="SHORTCUT ICON" href="gift_favicon.ico" title="Fashion Designing College in Guwahati, Interior Design Course College in Guwahati, Fashion Designing Course in Guwahati, Textile designing course in Guwahati Assam, Fashion Institutes in guwahati, Institute of fashion technology in guwahati, Interior Institutes in Guwahati">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -18,10 +19,11 @@
 <meta property="og:locale" content="en_IN">
 
 <!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Stitch & Space Institute">
-<meta name="twitter:description" content="Studio-based fashion and interior design education.">
-
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@GIFT_College" />
+<meta name="twitter:title" content="Guwahati Institute of Fashion Technology" />
+<meta name="twitter:description" content="For Enquiry Call us at +91 98641 04007 +91 361 356 0276" />
+<meta name="twitter:image" content="http://www.giftcollege.org/images/gift_logo.jpg" />
 <!-- Schema.org -->
 <script type="application/ld+json">
 {
@@ -848,42 +850,111 @@ img.testi-avatar{
   .hero-content .eyebrow{animation:none;}
 }
 
-/* ===== PHONE: keep the automatic movement, with its own slower timing ===== */
-@media (max-width:760px){
-  /* galleries and landing-page carousels: 4 photos per loop, about 6 seconds each */
-  .marquee-track,
-  .gal-track{animation-duration:24s !important;}
-
-  /* testimonials (landing, fashion and interior): 4 cards per loop, about 6 seconds each */
-  .testi-track{animation-duration:24s !important;}
-
-  /* placements: 8 photos per loop, about 6 seconds each */
-  .pl-track{animation-duration:48s !important;}
+/* ===== FASHION CAROUSEL (landing page): 8 photos, seamless loop ===== */
+.fc-marquee{
+  width:100%;
+  overflow:hidden;
+  margin-top:48px;
 }
-/* ===== PHONE: stop the items shrinking, so the loop distance matches the content ===== */
+.fc-track{
+  display:flex;
+  width:max-content;
+  animation:fc-loop 48s linear infinite;   /* lower the number to go faster */
+  will-change:transform;
+}
+.fc-group{
+  display:flex;
+  gap:20px;
+  padding-right:20px;                       /* same space after the last photo as between photos */
+  flex:0 0 auto;
+}
+.fc-item{
+  flex:0 0 auto;
+  width:340px;
+}
+.fc-photo{
+  position:relative;
+  aspect-ratio:4/3;
+  overflow:hidden;
+  border-radius:var(--radius);
+  background:#1c1c1e;
+  border:1px solid var(--line);
+}
+.fc-photo img{
+  position:absolute;inset:0;
+  width:100%;height:100%;
+  object-fit:cover;
+  object-position:center;                   /* change to e.g. "50% 30%" to shift the crop */
+  display:block;
+}
+.fc-caption{
+  margin-top:12px;
+  font-size:14px;
+  color:rgba(255,255,255,0.7);
+  min-height:2.8em;
+}
+.fc-track:hover{animation-play-state:paused;}
+@keyframes fc-loop{
+  from{transform:translate3d(0,0,0);}
+  to{transform:translate3d(-50%,0,0);}      /* moves exactly one set, then restarts */
+}
 @media (max-width:760px){
-  .marquee-track,
-  .gal-track,
-  .testi-track,
-  .pl-track{
-    width:max-content !important;
-    min-width:max-content;
-  }
-  .marquee-track > *,
-  .gal-track > *,
-  .testi-track > *,
-  .pl-track > *,
-  .testi-group,
-  .gal-group,
-  .pl-group{
-    flex-shrink:0 !important;
-    min-width:max-content;
-  }
-  .testi-card,
-  .carousel-slide,
-  .pl-item{
-    flex-shrink:0 !important;
-  }
+  .fc-item{width:260px;}
+  .fc-track{animation-duration:32s !important;}   /* phone timing: 8 photos, about 4 seconds each */
+  .fc-marquee{-webkit-mask-image:none;mask-image:none;}
+}
+/* ===== INTERIOR CAROUSEL (landing page): 8 photos, seamless loop ===== */
+.ic-marquee{
+  width:100%;
+  overflow:hidden;
+  margin-top:48px;
+}
+.ic-track{
+  display:flex;
+  width:max-content;
+  animation:ic-loop 48s linear infinite;   /* lower the number to go faster */
+  will-change:transform;
+}
+.ic-group{
+  display:flex;
+  gap:20px;
+  padding-right:20px;                       /* same space after the last photo as between photos */
+  flex:0 0 auto;
+}
+.ic-item{
+  flex:0 0 auto;
+  width:340px;
+}
+.ic-photo{
+  position:relative;
+  aspect-ratio:4/3;
+  overflow:hidden;
+  border-radius:var(--radius);
+  background:#1c1c1e;
+  border:1px solid var(--line);
+}
+.ic-photo img{
+  position:absolute;inset:0;
+  width:100%;height:100%;
+  object-fit:cover;
+  object-position:center;                   /* change to e.g. "50% 30%" to shift the crop */
+  display:block;
+}
+.ic-caption{
+  margin-top:12px;
+  font-size:14px;
+  color:rgba(255,255,255,0.7);
+  min-height:2.8em;
+}
+.ic-track:hover{animation-play-state:paused;}
+@keyframes ic-loop{
+  from{transform:translate3d(0,0,0);}
+  to{transform:translate3d(-50%,0,0);}      /* moves exactly one set, then restarts */
+}
+@media (max-width:760px){
+  .ic-item{width:260px;}
+  .ic-track{animation-duration:32s !important;}   /* phone timing: 8 photos, about 4 seconds each */
+  .ic-marquee{-webkit-mask-image:none;mask-image:none;}
 }
 </style>
 </head>
@@ -1169,58 +1240,27 @@ img.testi-avatar{
       </ul>
     </div>
   </div>
-  <div class="marquee" style="margin-top:48px;">
-    <div class="marquee-track">
-      <div class="carousel-slide">
-        <div class="carousel-photo">
-          <img src="fashion-design-institute-guwahati-gift-garment-construction.jpg.jpeg" alt="Garment construction class taken as a part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Garment Construction</p>
-      </div>
-      <div class="carousel-slide">
-        <div class="carousel-photo" data-label="Add runway show photo">
-          <img src="11.jpg.jpeg" alt="Runway Showcase by students of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Annual graduate runway showcase</p>
-      </div>
-      <div class="carousel-slide">
-        <div class="carousel-photo" data-label="Add textile lab photo">
-          <img src="fashion-design-institute-guwahati-gift-handloom-weaving.jpg.jpeg" alt="Handloom Weaving class taken as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Handloom Weaving</p>
-      </div>
-      <div class="carousel-slide">
-        <div class="carousel-photo" data-label="Add pattern cutting photo">
-          <img src="fashion-design-institute-guwahati-gift-pattern-making.jpg.jpeg" alt="Pattern making class taken as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Pattern making</p>
-      </div>
-      <div class="carousel-slide" aria-hidden="true">
-        <div class="carousel-photo" data-label="Add fashion studio photo">
-          <img src="brand visit.jpeg" alt="Students of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati going for a brand visit">
-        </div>
-        <p class="carousel-caption">Brand Visit</p>
-      </div>
-      <div class="carousel-slide" aria-hidden="true">
-        <div class="carousel-photo" data-label="Add runway show photo">
-          <img src="Surface Devlopment.jpg.jpeg" alt="Surface Development class taken as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Surface Development Class</p>
-      </div>
-      <div class="carousel-slide" aria-hidden="true">
-        <div class="carousel-photo" data-label="Add textile lab photo">
-          <img src="FD Set design for photoshoot B.jpg.jpeg" alt="Set Design activity taken as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Set Designing for photoshoot</p>
-      </div>
-      <div class="carousel-slide" aria-hidden="true">
-        <div class="carousel-photo" data-label="Add pattern cutting photo">
-          <img src="Circular & Recycle Fashion.jpg.jpeg" alt="Recycling materials to design dresses, an activity done as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Circular and recycled Fashion</p>
-      </div>
+  <div class="fc-marquee">
+  <div class="fc-track">
+    <div class="fc-group">
+      <div class="fc-item"><div class="fc-photo"><img src="fashion-design-institute-guwahati-gift-garment-construction.jpg.jpeg" alt="Garment construction class taken as a part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="fc-caption">Garment Construction</p></div>
+
+      <div class="fc-item"><div class="fc-photo"><img src="11.jpg.jpeg" alt="Runway Showcase by students of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="fc-caption">Annual graduate runway showcase</p></div>
+
+      <div class="fc-item"><div class="fc-photo"><img src="fashion-design-institute-guwahati-gift-handloom-weaving.jpg.jpeg" alt="Handloom Weaving class taken as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="fc-caption">Handloom Weaving</p></div>
+
+      <div class="fc-item"><div class="fc-photo"><img src="fashion-design-institute-guwahati-gift-pattern-making.jpg.jpeg" alt="Pattern making class taken as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="fc-caption">Pattern Making</p></div>
+
+      <div class="fc-item"><div class="fc-photo"><img src="brand visit.jpeg" alt="Students of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati going for a brand visit"></div><p class="fc-caption">Brand Visit</p></div>
+
+      <div class="fc-item"><div class="fc-photo"><img src="Surface Devlopment.jpg.jpeg" alt="Surface Development class taken as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="fc-caption">Surface Development</p></div>
+
+      <div class="fc-item"><div class="fc-photo"><img src="FD Set design for photoshoot B.jpg.jpeg" alt="Set Design activity taken as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="fc-caption">Set Designing for Photoshoot</p></div>
+
+      <div class="fc-item"><div class="fc-photo"><img src="Circular & Recycle Fashion.jpg.jpeg" alt="Recycling materials to design dresses, an activity done as part of BDes Fashion & Textile Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="fc-caption">Circular and Recycled Fashion</p></div>
     </div>
   </div>
+</div>
   <br><br>
   <div class="section-cta">
   <a href="GIFT Fashion designing Final page (1).html" class="btn btn-primary">Explore Fashion Designing</a>
@@ -1245,56 +1285,27 @@ img.testi-avatar{
       </ul>
     </div>
   </div>
-  <div class="marquee" style="margin-top:48px;">
-    <div class="marquee-track">
-      <div class="carousel-slide">
-        <div class="carousel-photo" data-label="Add model-making photo">
-          <img src="Communication.jpg" alt="Communication class taken as a part of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Spatial model-making workshop</p>
-      </div>
-      <div class="carousel-slide">
-        <div class="carousel-photo" data-label="Add rendering lab photo">
-          <img src="Interior-design-institute-guwahati-gift-3D -visualization.jpg.jpeg" alt="3D Visualization doen by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">3D visualisation and rendering lab</p>
-      </div>
-      <div class="carousel-slide">
-        <div class="carousel-photo" data-label="Add site visit photo">
-          <img src="Interior-design-institute-guwahati-gift-site visit.jpg.jpeg" alt="Model Making workshop attended by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Site visit to a live client project</p>
-      </div>
-      <div class="carousel-slide">
-        <div class="carousel-photo" data-label="Add materials library photo"></div>
-        <p class="carousel-caption">Materials and finishes library</p>
-      </div>
-      <div class="carousel-slide" aria-hidden="true">
-        <div class="carousel-photo" data-label="Add model-making photo">
-          <img src="Interior-design-institute-guwahati-gift-model-making.jpg.jpeg" alt="Model Making workshop attended by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Spatial model-making workshop</p>
-      </div>
-      <div class="carousel-slide" aria-hidden="true">
-        <div class="carousel-photo" data-label="Add rendering lab photo">
-          <img src="Interior-design-institute-guwahati-gift-Bdes-market-visit.jpg.jpeg" alt="Market Visit by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Market visit</p>
-      </div>
-      <div class="carousel-slide" aria-hidden="true">
-        <div class="carousel-photo" data-label="Add site visit photo">
-          <img src="live client.jpeg" alt="Live client project visit, by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Site visit to a live client project</p>
-      </div>
-      <div class="carousel-slide" aria-hidden="true">
-        <div class="carousel-photo" data-label="Add materials library photo">
-          <img src="Building material.jpeg" alt="Building matetials class, taken as a part of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati">
-        </div>
-        <p class="carousel-caption">Building Material</p>
-      </div>
+  <div class="ic-marquee">
+  <div class="ic-track">
+    <div class="ic-group">
+      <div class="ic-item"><div class="ic-photo"><img src="Communication.jpg" alt="Communication class taken as a part of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="ic-caption">Communication Class</p></div>
+
+      <div class="ic-item"><div class="ic-photo"><img src="Interior-design-institute-guwahati-gift-3D -visualization.jpg.jpeg" alt="3D Visualization doen by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="ic-caption">3D visualisation and rendering lab</p></div>
+
+      <div class="ic-item"><div class="ic-photo"><img src="Interior-design-institute-guwahati-gift-site visit.jpg.jpeg" alt="Live client Project visit attended by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="ic-caption">Site Visit to Live Client Project</p></div>
+
+      <div class="ic-item"><div class="ic-photo"><img src="Interior-design-institute-guwahati-gift-model-making.jpg.jpeg" alt="Model Making workshop attended by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="ic-caption">Spatial Model Making Workshop</p></div>
+
+      <div class="ic-item"><div class="ic-photo"><img src="Interior-design-institute-guwahati-gift-Bdes-market-visit.jpg.jpeg" alt="Market Visit by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="ic-caption">Market Visit</p></div>
+
+      <div class="ic-item"><div class="ic-photo"><img src="live client.jpeg" alt="Live client project visit, by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="ic-caption">Site Visit to Live Client project</p></div>
+
+      <div class="ic-item"><div class="ic-photo"><img src="Building material.jpeg" alt="Building matetials class, taken as a part of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="ic-caption">Building Material</p></div>
+
+      <div class="ic-item"><div class="ic-photo"><img src="Interior B.jpg" alt="3D Visualization doen by students of BDes Interior Design at Guwahati Institute of Fashion Technology (GIFT), Guwahati"></div><p class="ic-caption">3D Visualization and Rendering Lab</p></div>
     </div>
   </div>
+</div>
   <br><br>
   <div class="section-cta">
   <a href="GIFT Interior designing Final page.html" class="btn btn-primary">Explore Interior Designing</a>
@@ -1610,6 +1621,34 @@ img.testi-avatar{
   copy.setAttribute('aria-hidden','true');
   copy.querySelectorAll('img').forEach(function(img){ img.alt = ''; });
   g.parentNode.appendChild(copy);
+})();
+</script>
+<script>
+(function(){
+  var track = document.querySelector('.fc-track');
+  if(!track) return;
+  var group = track.querySelector('.fc-group');
+  if(!group || track.querySelector('.fc-clone')) return;
+
+  var copy = group.cloneNode(true);
+  copy.classList.add('fc-clone');
+  copy.setAttribute('aria-hidden', 'true');
+  copy.querySelectorAll('img').forEach(function(img){ img.alt = ''; });
+  track.appendChild(copy);
+})();
+</script>
+<script>
+(function(){
+  var track = document.querySelector('.ic-track');
+  if(!track) return;
+  var group = track.querySelector('.ic-group');
+  if(!group || track.querySelector('.ic-clone')) return;
+
+  var copy = group.cloneNode(true);
+  copy.classList.add('ic-clone');
+  copy.setAttribute('aria-hidden', 'true');
+  copy.querySelectorAll('img').forEach(function(img){ img.alt = ''; });
+  track.appendChild(copy);
 })();
 </script>
 </body>
